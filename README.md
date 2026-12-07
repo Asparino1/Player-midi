@@ -1,4 +1,4 @@
-Un semplice programma per collegare tra loro due periferiche midi, caricare un midi file come base musicale e visualizzare lo spartito dello strumento che si vuole suonare.
+Un semplice programma per collegare tra loro due periferiche midi (ad esempio Tastiera midi e PC), caricare un midi file come base musicale e visualizzare lo spartito dello strumento che si vuole suonare mentre scorre in tempo reale.
 
 Ottimo per studenti che vogliono imparare la musica.
 
