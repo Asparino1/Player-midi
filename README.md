@@ -1,3 +1,4 @@
 Un semplice programma per collegare tra loro due periferiche midi, caricare un midi file come base musicale e visualizzare lo spartito dello strumento da suonare.
 Ottimo per studenti che vogliono imparare la musica.
 La cosa bella del progetto? E' stato scritto interamente in chat e generato dall'AI :)
+<img width="982" height="592" alt="schermata" src="https://github.com/user-attachments/assets/83129f27-5b8f-4ef7-aadc-ca9e3eb49eef" />
