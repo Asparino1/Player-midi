@@ -4,7 +4,7 @@ Ottimo per studenti che vogliono imparare la musica.
 
 La cosa bella del progetto? E' stato scritto interamente in chat e generato dall'AI :)
 
-Per installarlo estrai i file del .zip nella stessa cartella ed esegui "build.bat"
+Per installarlo estrai i files del .zip nella stessa cartella ed esegui "build.bat"
 
 
 <img width="982" height="592" alt="schermata" src="https://github.com/user-attachments/assets/83129f27-5b8f-4ef7-aadc-ca9e3eb49eef" />
